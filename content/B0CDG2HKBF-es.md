@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Soporte de actualización de firmware
-- Admite la configuración de teclas en el software 8BitDo Ultimate - versión móvil (sólo modo teclado)
-- botón para cambiar de modo, adecuado para juegos 2D
 - Compatible con Switch, Android y Raspberry Pi
+- botón para cambiar de modo, adecuado para juegos 2D
+- Soporte de actualización de firmware
 - Pesa 24,8 gramos y tiene 16 teclas. Ultraportátil y versátil.
+- Admite la configuración de teclas en el software 8BitDo Ultimate - versión móvil (sólo modo teclado)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CDG2HKBF{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Usb frontal
 - Potencía 4x50w
 - Compatible con android
 - Lectura de archivos flac
-- Usb frontal
 - Panel antirrobo desmontable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
