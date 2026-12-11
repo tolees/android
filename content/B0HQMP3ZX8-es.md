@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ancvet Adaptador CarPlay Inalámbrico para Coche Convertidor 2 en 1 de CarPlay y Android Auto con Cable a Inalámbrico Mini USB-A/USB-C Plug & Play con Reconexión Automática WiFi Doble Banda Ónix'
-date: 2026-12-06 19:30:46
+date: 2026-12-11 06:41:17
 image: 'https://m.media-amazon.com/images/I/41GUjJMQYTL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido | Bluetooth Wireless Noise Cancelling diseño plegable 75h de batería carga rápida AI Clear Calls iOS y Android - Negro'
-date: 2026-12-08 11:41:36
+date: 2026-12-10 17:25:52
 image: 'https://m.media-amazon.com/images/I/31o3xQBc-VL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HBRFPTFB/?tag=tolees-21'
 descuento: '40.66'
-average: '101.49999999999983'
+average: '99.714285714285566'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
