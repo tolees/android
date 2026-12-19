@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Carpuride W905 Coche Carplay Pantalla Portátil 9" Pantallatáctil | Inalámbrico Carplay & Android Auto 4K Frontal & Trasera Cámara Grabación Bucle Bluetooth Mirror Link GPS Siri.'
-date: 2026-11-27 14:06:00
-image: 'https://m.media-amazon.com/images/I/512XSkySAbL._SL500_._SL400_.jpg'
+date: 2026-12-18 16:55:23
+image: 'https://m.media-amazon.com/images/I/41FVleCXYoL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CN6NF7ZQ/?tag=tolees-21'
 descuento: '47.36'
-average: '170.98499999999876'
+average: '167.55076923076811'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
