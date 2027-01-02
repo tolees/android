@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Teclas con retroiluminación RGB con 20 efectos / Full antighosting
 - Tecnología Hot Swap para intercambiar los switches
-- Conexión por cable (USB) - Configuración del teclado sin software
-- Teclado mecánico con switches mecánicos lubricados
 - Compatible con Windows, Android y Mac
+- Teclado mecánico con switches mecánicos lubricados
+- Conexión por cable (USB) - Configuración del teclado sin software
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CT95FCZP{{</world>}}
